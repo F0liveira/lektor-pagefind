@@ -1,0 +1,12 @@
+/dist/
+/build/
+__pycache__/
+*.egg-info/
+*~
+*#
+/.coverage*
+/htmlcov/
+/.nox/
+/.venv/
+/.pytest_cache/
+/.ruff_cache/

@@ -1,0 +1,77 @@
+[project]
+name = "lektor-pagefind"
+version = "0.1.0"
+description = "Lektor plugin that adds Pagefind static search to your site."
+authors = [{name = "Fábio Oliveira"}]
+keywords = ["Lektor plugin", "pagefind", "search", "static-site"]
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+readme = "README.md"
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Plugins",
+  "Environment :: Web Environment",
+  "Framework :: Lektor",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+requires-python = ">= 3.10"
+dependencies = [
+  "pagefind[bin] >= 1.5, < 2",
+]
+
+[project.optional-dependencies]
+# Pagefind's extended build, with better support for Chinese, Japanese and Thai
+extended = ["pagefind[extended] >= 1.5, < 2"]
+
+[project.urls]
+Homepage = "https://github.com/F0liveira/lektor-pagefind"
+Source = "https://github.com/F0liveira/lektor-pagefind"
+Issues = "https://github.com/F0liveira/lektor-pagefind/issues"
+Changelog = "https://github.com/F0liveira/lektor-pagefind/blob/master/CHANGES.md"
+
+[project.entry-points."lektor.plugins"]
+pagefind = "lektor_pagefind:PagefindPlugin"
+
+[build-system]
+# hatchling instead of setuptools: an editable setuptools install leaves an
+# .egg-info behind, and Lektor then finds the plugin twice
+# ("Plugin is already registered").
+requires = ["hatchling >= 1.28.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.sdist]
+include = ["/lektor_pagefind.py", "/tests", "/README.md", "/CHANGES.md", "/LICENSE"]
+
+[dependency-groups]
+dev = [
+  "lektor >= 3.3.13",
+  "pytest",
+]
+
+[tool.uv]
+exclude-newer = "7 days"
+
+[tool.uv.prerelease-package]
+lektor = "allow"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 91
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+force-single-line = true
+order-by-type = false

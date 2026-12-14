@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.1.0 (unreleased)
+
+First release.
+
+- Run Pagefind over the output folder after each full build, using the binary from the `pagefind` package on PyPI
+- Keep the bundle when Lektor prunes the output, and replace it in one go so stale index files don't pile up
+- Template helpers `pagefind_assets()`, `pagefind_ui()` and `pagefind_url()` for the Component UI and the Default UI
+- Settings in `configs/pagefind.ini`, a `no-pagefind` build flag and a `server` option for `lektor server`
