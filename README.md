@@ -153,4 +153,4 @@ To try local changes on a real site, put a copy (or clone) of this repo in the s
 
 ## License
 
-BSD 3-Clause, see [LICENSE](LICENSE).
+BSD 3-Clause, see [LICENSE](https://github.com/F0liveira/lektor-pagefind/blob/master/LICENSE).

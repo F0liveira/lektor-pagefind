@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-15)
+
+- Use a full URL for the license link in the README, so it isn't broken on PyPI and getlektor.com
+
 ## 0.1.0 (2026-12-15)
 
 First release.

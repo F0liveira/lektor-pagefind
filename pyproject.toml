@@ -1,6 +1,6 @@
 [project]
 name = "lektor-pagefind"
-version = "0.1.0"
+version = "0.1.1"
 description = "Lektor plugin that adds Pagefind static search to your site."
 authors = [{name = "Fábio Oliveira"}]
 keywords = ["Lektor plugin", "pagefind", "search", "static-site"]
