@@ -2,7 +2,7 @@
 
 Add search to your [Lektor](https://www.getlektor.com/) site with [Pagefind](https://pagefind.app/).
 
-![Searching a Lektor blog with Pagefind](https://raw.githubusercontent.com/F0liveira/lektor-pagefind/master/docs/demo.gif)
+![Searching a Lektor blog with Pagefind](docs/demo.gif)
 
 Pagefind indexes the HTML of a built site and writes a small static search bundle next to it, so search works on any static host with no server or external service. This plugin runs Pagefind for you after every Lektor build and gives you a couple of template helpers to drop the search UI into your pages.
 
